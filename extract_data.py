@@ -45,7 +45,7 @@ print("\n Extracting and chunking PDFs...")
 for filename in os.listdir(pdf_folder):
     if filename.endswith(".pdf"):
         file_path = os.path.join(pdf_folder, filename)
-        print(f"→ Extracting: {filename}")
+        print(f"=> Extracting: {filename}")
         text = extract_text_from_pdf(file_path)
         if not text.strip():
             print(f"Skipping {filename} (no extractable text)")
